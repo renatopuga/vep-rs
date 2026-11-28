@@ -149,5 +149,3 @@ bcftools view -t '9:5021937-5126899,chr9:5021937-5126899' \
     -Oz -o /content/jak2.filtered.vcf.gz /content/filtered.vcf.gz
 source scripts/sessao.sh /content/jak2.filtered.vcf.gz
 ```
-
-Repita as partes 1 a 4. Para os VCFs didáticos que também incluem os cromossomos 13 e 19, consulte a extensão no [guia do professor](docente/README.md). O guia inclui o gabarito, a origem dos arquivos e os passos para publicar esta pasta no GitHub.
